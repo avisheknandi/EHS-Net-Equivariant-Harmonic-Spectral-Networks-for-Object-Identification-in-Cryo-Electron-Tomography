@@ -1,0 +1,7 @@
+czii_data/
+
+# Python cache/artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
