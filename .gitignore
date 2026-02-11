@@ -1,7 +1,15 @@
-czii_data/
 
-# Python cache/artifacts
+# Exclude full dataset
+czii_data/
+*.zarr
+*.mrc
+
+# Exclude large checkpoints (>100MB) but keep specific ones if needed
+*.pth
+!ehsnet_sota_checkpoint.pth
+
+# System
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+.DS_Store
+.idea/
+.vscode/
